@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Aryan Dwivedi </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About me</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact me</a></li>
+            </ul>
+            <a href="contact.html" class="hire-btn">Hire Me</a>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="page-section contact-section">
+        <div class="container section-content">
+            <h1 class="section-title">Get In Touch</h1>
+            <p class="section-subtitle">I'd love to discuss your project. Feel free to reach out!</p>
+            
+            <form class="contact-form" id="contactForm">
+                <input 
+                    type="text" 
+                    placeholder="Your Name" 
+                    required
+                    class="form-input"
+                >
+                <input 
+                    type="email" 
+                    placeholder="Your Email" 
+                    required
+                    class="form-input"
+                >
+                <input 
+                    type="tel" 
+                    placeholder="Your Phone" 
+                    class="form-input"
+                >
+                <textarea 
+                    placeholder="Your Message" 
+                    rows="6" 
+                    required
+                    class="form-input"
+                ></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>hello.aryandwivedi@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+91 9120782518</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Roorkee</p>
+                </div>
+            </div>
+
+            <div class="social-links" style="margin-top: 4rem;">
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Github"><i class="fab fa-dribbble"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Aryan Dwivedi. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
